@@ -20,7 +20,7 @@ Diaries has no tolerance for objectionable content or abusive behaviour. You agr
 
 - Posts, comments, chat messages, group names, names and bios that contain slurs, threats or other banned terms are blocked before they are published.
 - Every post, comment, profile, chat message, chat room and conversation can be reported, and every person can be blocked.
-- During this beta, reports are reviewed by the Diaries team at {{CONTACT_EMAIL}}. Email the team about anything serious and it will be reviewed within 24 hours.
+- During this beta, reports are reviewed by the Diaries team at jashua9@gmail.com. Email the team about anything serious and it will be reviewed within 24 hours.
 - The demo build keeps everything on your phone, including reports you file there, and sends nothing. Reports filed from a shared sample account can be read by anyone who signs in to the sample admin account on that phone; reports from your own account can't. To reach the team, use the email address above.
 - We remove content that breaks the rules and suspend or remove the accounts that posted it.
 
@@ -38,4 +38,4 @@ You can delete your account at any time in Profile > Settings > Delete account. 
 
 ## Changes and contact
 
-We may update these terms; we'll show the new date above and tell you in the app about significant changes. Questions: {{CONTACT_EMAIL}}.
+We may update these terms; we'll show the new date above and tell you in the app about significant changes. Questions: jashua9@gmail.com.

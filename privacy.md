@@ -41,4 +41,4 @@ Diaries is not for anyone under 17.
 
 ## Changes and contact
 
-We'll update the date above when this policy changes. Questions, data requests and safety reports: {{CONTACT_EMAIL}}.
+We'll update the date above when this policy changes. Questions, data requests and safety reports: jashua9@gmail.com.
